@@ -668,7 +668,7 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change', themeRefre
 new MutationObserver(themeRefresh).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 readColors(); setStep(1);
 requestAnimationFrame(frame);
-window.sim = { Z, fold, zoneOf, omegaP, vgP, solveE, bands, extOf, elState, vgE, setStep, setK, sync };
+window.sim = { Z, fold, zoneOf, omegaP, vgP, solveE, bands, extOf, elState, vgE, setStep: i => setStep(i + 1), setK, sync };
 })();
 </script>
 
